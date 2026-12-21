@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página não encontrada | Amercom</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b121e">
+<script>document.write('<base href="'+(location.hostname.endsWith('github.io')?'/'+location.pathname.split('/')[1]+'/':'/')+'">')</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Montserrat;font-weight:300 800;font-display:swap;src:url(assets/montserrat.woff2) format("woff2")}
+@font-face{font-family:"Fira Sans";font-weight:400;font-display:swap;src:url(assets/fira-sans-400.woff2) format("woff2")}
+@font-face{font-family:"Fira Sans";font-weight:600;font-display:swap;src:url(assets/fira-sans-600.woff2) format("woff2")}
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;padding:32px 20px;background:#0b121e;color:#f1f5f9;font:17px/1.6 "Fira Sans",system-ui,sans-serif}
+main{width:min(560px,100%);display:grid;gap:22px;justify-items:start}img{display:block;width:186px;height:48px}
+svg{width:100%;height:auto;border:1px solid #273244;border-radius:16px;background:#1d242f}
+h1{margin:6px 0 0;font:600 clamp(30px,7vw,44px)/1.1 Montserrat,sans-serif;letter-spacing:-.015em}p{margin:0;color:#a0a5ac;max-width:48ch}
+nav{display:flex;flex-wrap:wrap;gap:10px}a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;border:1.5px solid #273244;color:#f1f5f9;font-weight:600;text-decoration:none}a:hover{border-color:#f1f5f9}a.p{background:#38bdf8;border-color:#38bdf8;color:#0b121e}a.p:hover{background:#f1f5f9;border-color:#f1f5f9}
+:focus-visible{outline:2.5px solid #38bdf8;outline-offset:3px}
+.on{fill:#38bdf8}.off{fill:#f87171;animation:b .9s steps(1) infinite}@keyframes b{50%{opacity:.2}}@media(prefers-reduced-motion:reduce){.off{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <img src="assets/logo-amercom.svg" alt="Amercom IT &amp; Telecommunication" width="186" height="48">
+  <svg viewBox="0 0 560 96" role="img" aria-label="Switch com uma porta apagada"><g id="p"></g></svg>
+  <h1>Esta porta está sem link</h1>
+  <p>A página que você procura não existe ou mudou de endereço. <span lang="en">This page does not exist or has moved.</span></p>
+  <nav><a class="p" href="./">Voltar ao site</a><a href="en/" lang="en">English version</a></nav>
+</main>
+<script>
+{let s='';for(let r=0;r<2;r++)for(let k=0;k<12;k++){const x=24+k*43+(k>5?0:0),y=18+r*36,bad=r===0&&k===8;s+=`<rect x="${x}" y="${y}" width="34" height="26" rx="4" fill="#0b121e"${bad?' stroke="#f87171" stroke-width="2"':''}/><circle class="${bad?'off':'on'}" cx="${x+17}" cy="${y+13}" r="4.500"/>`.replace('4.500','4.5')}document.getElementById('p').innerHTML=s}
+</script>
+</body>
+</html>
